@@ -1,10 +1,10 @@
 # Task List
- - Put the ring texture
- - Put the Shadow of the Darkness entity texture
- - Super 1: Endermites at 800 HP
- - Super 2: Witches at 700 HP
- - Super 3: Illusioners at 600 HP
- - Super 4: Vindicators at 500 HP
- - Super 5: Evokers at 400 HP
+ DONE - Put the ring texture
+ DONE - Put the Shadow of the Darkness entity texture
+ - Super 1: Endermites every 7s
+ - Super 2: Witches every 15s
+ - Super 3: Illusioners every 60s
+ - Super 4: Vindicators every 20s
+ - Super 5: Evokers every 45s
  - Super 6: Random Teleport
  - Include all the dialogues
