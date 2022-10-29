@@ -8,5 +8,5 @@
  - Super 5: Evokers every 45s [DONE]
  - Super 6: Random Teleport [DONE]
  - Super 7: Creepers every 120s [DONE]
- - Include all the ring mechanics
+ - Include all the ring mechanics [DONE]
  - The ring is a totem [DONE]
