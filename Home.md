@@ -1,11 +1,13 @@
 # Task List
  - Put the ring texture [DONE]
  - Put the Shadow of the Darkness entity texture [DONE]
- - Super 1: Endermites every 7s
- - Super 2: Witches every 15s
- - Super 3: Illusioners every 60s
- - Super 4: Vindicators every 20s
- - Super 5: Evokers every 45s
- - Super 6: Random Teleport
- - Super 7: Creepers every 120s
+ - Super 1: Endermites every 7s [DONE]
+ - Super 2: Witches every 15s [DONE]
+ - Super 3: Illusioners every 60s [DONE]
+ - Super 4: Vindicators every 20s [DOME]
+ - Super 5: Evokers every 45s [DONE]
+ - Super 6: Random Teleport [DONE]
+ - Super 7: Creepers every 120s [DONE]
  - Include all the dialogues
+ - Include all the ring mechanics
+ - The ring will be a totem
