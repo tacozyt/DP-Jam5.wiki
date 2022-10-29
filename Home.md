@@ -7,5 +7,5 @@
  - Super 4: Vindicators every 20s
  - Super 5: Evokers every 45s
  - Super 6: Random Teleport
- - Super 7: Charged Creepers every 120s
+ - Super 7: Creepers every 120s
  - Include all the dialogues
