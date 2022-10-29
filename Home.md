@@ -1,6 +1,6 @@
 # Task List
- DONE - Put the ring texture
- DONE - Put the Shadow of the Darkness entity texture
+ - Put the ring texture [DONE]
+ - Put the Shadow of the Darkness entity texture [DONE]
  - Super 1: Endermites every 7s
  - Super 2: Witches every 15s
  - Super 3: Illusioners every 60s
