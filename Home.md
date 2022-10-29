@@ -10,4 +10,4 @@
  - Super 7: Creepers every 120s [DONE]
  - Include all the dialogues
  - Include all the ring mechanics
- - The ring will be a totem
+ - The ring is a totem
